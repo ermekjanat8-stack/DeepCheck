@@ -1,0 +1,801 @@
+{
+  "seed": 20261121,
+  "method": "Frozen pretrained ViT + newly trained binary logistic head (769 parameters)",
+  "selected_epoch": 61,
+  "results": {
+    "train": {
+      "n": 70,
+      "accuracy": 0.9857142857142858,
+      "confusion_matrix": [
+        [
+          34,
+          1
+        ],
+        [
+          0,
+          35
+        ]
+      ],
+      "loss": 0.19556765030894394
+    },
+    "validation": {
+      "n": 10,
+      "accuracy": 0.7,
+      "confusion_matrix": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "loss": 0.6308516700523982
+    },
+    "test": {
+      "n": 20,
+      "accuracy": 0.75,
+      "confusion_matrix": [
+        [
+          8,
+          2
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "loss": 0.5706890710231594
+    }
+  },
+  "baseline": {
+    "train": {
+      "n": 70,
+      "accuracy": 0.4,
+      "confusion_matrix": [
+        [
+          15,
+          20
+        ],
+        [
+          22,
+          13
+        ]
+      ],
+      "loss": 1.0055513386470047
+    },
+    "validation": {
+      "n": 10,
+      "accuracy": 0.6,
+      "confusion_matrix": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "loss": 0.7676921660593438
+    },
+    "test": {
+      "n": 20,
+      "accuracy": 0.7,
+      "confusion_matrix": [
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "loss": 0.6024781103485529
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "n": 70,
+        "accuracy": 0.7,
+        "confusion_matrix": [
+          [
+            23,
+            12
+          ],
+          [
+            9,
+            26
+          ]
+        ],
+        "loss": 0.652486647106701
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.4,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "loss": 0.6965135003838956
+      }
+    },
+    {
+      "epoch": 25,
+      "train": {
+        "n": 70,
+        "accuracy": 0.9428571428571428,
+        "confusion_matrix": [
+          [
+            32,
+            3
+          ],
+          [
+            1,
+            34
+          ]
+        ],
+        "loss": 0.3274475323519202
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.7,
+        "confusion_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6399513907960621
+      }
+    },
+    {
+      "epoch": 50,
+      "train": {
+        "n": 70,
+        "accuracy": 0.9857142857142858,
+        "confusion_matrix": [
+          [
+            34,
+            1
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.2228688016525531
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.7,
+        "confusion_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6313942424739769
+      }
+    },
+    {
+      "epoch": 75,
+      "train": {
+        "n": 70,
+        "accuracy": 0.9857142857142858,
+        "confusion_matrix": [
+          [
+            34,
+            1
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.16916264925493976
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.7,
+        "confusion_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.631574867131811
+      }
+    },
+    {
+      "epoch": 100,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.13618956195770393
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.7,
+        "confusion_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6354259631780508
+      }
+    },
+    {
+      "epoch": 125,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.11386082946321689
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.6,
+        "confusion_matrix": [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6411568805961535
+      }
+    },
+    {
+      "epoch": 150,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.09775081923763626
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6477657490759526
+      }
+    },
+    {
+      "epoch": 175,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.08559536041398452
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6546907564599512
+      }
+    },
+    {
+      "epoch": 200,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.07611102401547619
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.66162558003225
+      }
+    },
+    {
+      "epoch": 225,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.06851464359458465
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6684086378786589
+      }
+    },
+    {
+      "epoch": 250,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.06230092396177888
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6749593361381337
+      }
+    },
+    {
+      "epoch": 275,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.057129261104945886
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.681242118198972
+      }
+    },
+    {
+      "epoch": 300,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.05276178639031406
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6872462812816806
+      }
+    },
+    {
+      "epoch": 325,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.04902743395100395
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6929746141967559
+      }
+    },
+    {
+      "epoch": 350,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.045800097708383856
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.6984369721646909
+      }
+    },
+    {
+      "epoch": 375,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.04298482403364811
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.7036466337943247
+      }
+    },
+    {
+      "epoch": 400,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.04050879028075278
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.7086182403784153
+      }
+    },
+    {
+      "epoch": 425,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.03831524037909367
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.7133666433369524
+      }
+    },
+    {
+      "epoch": 450,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.03635930619748218
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.7179062766586524
+      }
+    },
+    {
+      "epoch": 475,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.03460506506706734
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.7222508339960353
+      }
+    },
+    {
+      "epoch": 500,
+      "train": {
+        "n": 70,
+        "accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            35,
+            0
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "loss": 0.033023427496092085
+      },
+      "validation": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion_matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "loss": 0.7264131222951561
+      }
+    }
+  ],
+  "limitations": [
+    "Only 100 images; test contains 20 images.",
+    "Backbone pretraining overlap with these images is unknown. This is not an independent benchmark.",
+    "No identity IDs: identity-disjoint splits cannot be verified. Exact duplicates excluded.",
+    "Fake class is StyleGAN portraits, not face-swap videos or modern generators.",
+    "Threshold 0.5 for metrics, no calibration. Demonstration only."
+  ]
+}

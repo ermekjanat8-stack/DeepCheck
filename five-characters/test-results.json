@@ -1,0 +1,66 @@
+{
+  "enrolled_images": [
+    {
+      "image": "artem/front.png",
+      "expected": "DEMO-001",
+      "actual": "DEMO-001",
+      "method": "sha256_exact_file"
+    },
+    {
+      "image": "artem/side.png",
+      "expected": "DEMO-001",
+      "actual": "DEMO-001",
+      "method": "sha256_exact_file"
+    },
+    {
+      "image": "mira/front.png",
+      "expected": "DEMO-002",
+      "actual": "DEMO-002",
+      "method": "sha256_exact_file"
+    },
+    {
+      "image": "mira/side.png",
+      "expected": "DEMO-002",
+      "actual": "DEMO-002",
+      "method": "sha256_exact_file"
+    },
+    {
+      "image": "lev/front.png",
+      "expected": "DEMO-003",
+      "actual": "DEMO-003",
+      "method": "sha256_exact_file"
+    },
+    {
+      "image": "lev/side.png",
+      "expected": "DEMO-003",
+      "actual": "DEMO-003",
+      "method": "sha256_exact_file"
+    },
+    {
+      "image": "alisa/front.png",
+      "expected": "DEMO-004",
+      "actual": "DEMO-004",
+      "method": "sha256_exact_file"
+    },
+    {
+      "image": "alisa/side.png",
+      "expected": "DEMO-004",
+      "actual": "DEMO-004",
+      "method": "sha256_exact_file"
+    },
+    {
+      "image": "timur/front.png",
+      "expected": "DEMO-005",
+      "actual": "DEMO-005",
+      "method": "sha256_exact_file"
+    },
+    {
+      "image": "timur/side.png",
+      "expected": "DEMO-005",
+      "actual": "DEMO-005",
+      "method": "sha256_exact_file"
+    }
+  ],
+  "note": "Проверены внесённые изображения. Не тест новых ракурсов.",
+  "unregistered_portraits_rejected": 2
+}

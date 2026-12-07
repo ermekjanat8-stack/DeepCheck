@@ -1,0 +1,50 @@
+{
+  "enrollment": "Only five front portraits; side portraits not enrolled",
+  "held_out_views": [
+    {
+      "image": "five-characters\\artem\\side.png",
+      "expected": "DEMO-001",
+      "actual": "DEMO-001",
+      "similarity": 0.8725
+    },
+    {
+      "image": "five-characters\\mira\\side.png",
+      "expected": "DEMO-002",
+      "actual": "DEMO-002",
+      "similarity": 0.8259
+    },
+    {
+      "image": "five-characters\\lev\\side.png",
+      "expected": "DEMO-003",
+      "actual": "DEMO-003",
+      "similarity": 0.8594
+    },
+    {
+      "image": "five-characters\\alisa\\side.png",
+      "expected": "DEMO-004",
+      "actual": "DEMO-004",
+      "similarity": 0.8399
+    },
+    {
+      "image": "five-characters\\timur\\side.png",
+      "expected": "DEMO-005",
+      "actual": "DEMO-005",
+      "similarity": 0.8845
+    }
+  ],
+  "unregistered": [
+    {
+      "image": "portrait-1.png",
+      "state": "no_face",
+      "similarity": null
+    },
+    {
+      "image": "portrait-2.png",
+      "state": "unknown",
+      "similarity": 0.4274
+    }
+  ],
+  "blank_image": "no_face",
+  "invalid_image_status": 422,
+  "note": "Five synthetic characters only; small demonstration, not a general accuracy estimate."
+}

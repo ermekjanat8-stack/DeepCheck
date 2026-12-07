@@ -1,0 +1,602 @@
+{
+  "bfe461822bf64445084cb0227a38533c44610fd22220e8c75564ea76414ac023": {
+    "id": "DC-001",
+    "description": "Портрет анфас: очень короткие светлые волосы, лёгкая улыбка, светлая одежда; на фоне деревянные вертикальные детали.",
+    "source_path": "data/train/real/12398.jpg",
+    "synthetic": false
+  },
+  "19da76bc57cb944fc5978eecfcb77860f9047cc222c232e428aa7b7468916923": {
+    "id": "DC-002",
+    "description": "Портрет анфас: очки в тонкой оправе, синяя бандана с белым узором, белая футболка и лёгкая улыбка.",
+    "source_path": "data/train/real/12374.jpg",
+    "synthetic": false
+  },
+  "c072c50b6d6d6bf6981358c8312667a7c0bb9b809e088d225994daf9da719f76": {
+    "id": "DC-003",
+    "description": "Улыбающееся лицо в тёмных очках-авиаторах; короткие волосы, открытый рот; на заднем плане люди и светлое небо.",
+    "source_path": "data/train/real/12394.jpg",
+    "synthetic": false
+  },
+  "025654f53883ad22a1c936f262129c3690a04822efa9714bf3688c5749bf61ef": {
+    "id": "DC-004",
+    "description": "Длинные прямые светло-каштановые волосы, приоткрытый рот и рука возле щеки; виден фиолетовый рукав.",
+    "source_path": "data/train/real/12434.jpg",
+    "synthetic": false
+  },
+  "2a1fb0e39a3d01b827de42b589e3b7fa8101efe93ff552f38bf545bb4aae5b13": {
+    "id": "DC-005",
+    "description": "Очки в прямоугольной оправе, сине-красный головной убор, лёгкая улыбка; у края кадра яркая жёлто-красная ткань.",
+    "source_path": "data/train/real/12432.jpg",
+    "synthetic": false
+  },
+  "d05b03dc74e9b028b343fc6ba81922fdc68093b771ccef5462ee5ea796e8385e": {
+    "id": "DC-006",
+    "description": "Короткие тёмные волосы и небольшая улыбка; полосатая спортивная одежда, на фоне группа людей на улице.",
+    "source_path": "data/train/real/12406.jpg",
+    "synthetic": false
+  },
+  "64e25a64445b149288156bcb85e800ad32e32fe3241b5da1543e23918a95f2f2": {
+    "id": "DC-007",
+    "description": "Светлые вьющиеся волосы, светлая ткань за головой, розовая помада; лицо немного повёрнуто в сторону.",
+    "source_path": "data/train/real/12348.jpg",
+    "synthetic": false
+  },
+  "421830d4c594220dd50ce9f9ecaebf1a1b53e51c265f3b98339b505a4d747897": {
+    "id": "DC-008",
+    "description": "Короткие взъерошенные волосы с красноватым оттенком, чёрные прямоугольные очки и улыбка; белый воротник под тёмной одеждой.",
+    "source_path": "data/train/real/12386.jpg",
+    "synthetic": false
+  },
+  "b32fdd6ebf66b7c43c90b7b33e5354061389a1c06fadf3005ee872b0a19ae94e": {
+    "id": "DC-009",
+    "description": "Короткие зачёсанные вверх тёмные волосы, борода и лёгкая улыбка; яркое боковое освещение и размытый фон.",
+    "source_path": "data/train/real/12364.jpg",
+    "synthetic": false
+  },
+  "87a7941f4ebc952530c0c521dfbb300a21d3b4ce6442a354ea67bfcf90d75df0": {
+    "id": "DC-010",
+    "description": "Длинные тёмные волосы; взгляд направлен в сторону, рот открыт в улыбке; светлый размытый фон.",
+    "source_path": "data/train/real/12404.jpg",
+    "synthetic": false
+  },
+  "29d48f1a86d336938711d66cc9ecd69404e77593f4359bcdf00ea390cf121396": {
+    "id": "DC-011",
+    "description": "Длинные тёмные волосы, серая кепка козырьком назад и широкая улыбка; тёмный фон с людьми.",
+    "source_path": "data/train/real/12378.jpg",
+    "synthetic": false
+  },
+  "1e5e14e94e21e335eb108d34c570cc2805d0a3492c4714e0663d056154dd6907": {
+    "id": "DC-012",
+    "description": "Короткие светлые волосы, серьги и сдержанное выражение лица; пёстрая одежда, на фоне зелень.",
+    "source_path": "data/train/real/12382.jpg",
+    "synthetic": false
+  },
+  "4ce0ebcc41d45603b7c8b33068d2f62131f151af5546e91123f67f2c8af7c870": {
+    "id": "DC-013",
+    "description": "Широкополая светлая шляпа с тёмной лентой, шарф, усы и борода; широкая улыбка.",
+    "source_path": "data/train/real/12408.jpg",
+    "synthetic": false
+  },
+  "d1142c030a3cb4179a1824503bc78493bb3c007027066600eaba27955b1308ef": {
+    "id": "DC-014",
+    "description": "Тёмные прямоугольные очки, короткие волосы и борода; улыбка, на фоне яркая красно-оранжевая стена.",
+    "source_path": "data/train/real/12370.jpg",
+    "synthetic": false
+  },
+  "1ef35ad90d4d9abbfa05b3490066406bbf6f6274407da19a8075db8749da5f0c": {
+    "id": "DC-015",
+    "description": "Портрет снят снизу: тёмные волосы убраны назад, глаза прикрыты, небольшая улыбка; рядом частично виден другой человек.",
+    "source_path": "data/train/real/12362.jpg",
+    "synthetic": false
+  },
+  "9b5a00fd41a4593b4c5ac1e95d4392bd1b9c174a1f7f32c7875739540e4677a4": {
+    "id": "DC-016",
+    "description": "Короткие каштановые волосы, серьги и бордовая одежда; спокойное выражение лица, светлый фон.",
+    "source_path": "data/train/real/12440.jpg",
+    "synthetic": false
+  },
+  "2e40e6c1200d81883b689a82e895e3bcb1724ccf2eab49354dd7359fbb4527f7": {
+    "id": "DC-017",
+    "description": "Светло-каштановые волосы убраны назад, широкая улыбка; портрет на улице при ярком дневном свете.",
+    "source_path": "data/train/real/12428.jpg",
+    "synthetic": false
+  },
+  "1aff98b9d9e293d09a94fe6ed96d32a1c1b127d71e0f558c684fb88884f06360": {
+    "id": "DC-018",
+    "description": "Короткие тёмные волосы, слегка открытый рот, тёмная верхняя одежда с меховой отделкой; взгляд направлен в сторону.",
+    "source_path": "data/train/real/12426.jpg",
+    "synthetic": false
+  },
+  "2a0c61f777bc391bc531b6b458e3e90829997b27fd26cab7080903d33391b610": {
+    "id": "DC-019",
+    "description": "Длинные светло-каштановые волосы; лицо в три четверти, взгляд вниз и в сторону; зелёный размытый фон.",
+    "source_path": "data/train/real/12358.jpg",
+    "synthetic": false
+  },
+  "655cdc73a0997f6a7de0dd9a1576d061c3cb5abc1d1e5d6f9ea706b190591f8b": {
+    "id": "DC-020",
+    "description": "Короткая асимметричная стрижка, серьги-кольца и красная помада; красная одежда, улыбка.",
+    "source_path": "data/train/real/12400.jpg",
+    "synthetic": false
+  },
+  "2f41381bfaa6a90f6cee60773753547042155ff8b750b35936fca306a6cd2a73": {
+    "id": "DC-021",
+    "description": "Длинные прямые чёрные волосы с центральным пробором и тёмная помада; улыбка, тёмный фон с крупными светлыми знаками.",
+    "source_path": "data/train/real/12414.jpg",
+    "synthetic": false
+  },
+  "a7492f526f2e720d99a3759b05596e18b9adaf448b348ac64efa04ae134cfb8f": {
+    "id": "DC-022",
+    "description": "Светлые волосы убраны назад, очки в тёмной оправе и улыбка; на лбу и щеке заметны тёмные пятна краски.",
+    "source_path": "data/train/real/12430.jpg",
+    "synthetic": false
+  },
+  "5a20aaed8d354c10fc974c6384643393a3099f29671f54bbb6a1049ee66d3b59": {
+    "id": "DC-023",
+    "description": "Светлые волосы зачёсаны вверх, яркая розовая помада и серьги; рука возле шеи, взгляд прямо в камеру.",
+    "source_path": "data/train/real/12416.jpg",
+    "synthetic": false
+  },
+  "7b18122a6e721d6def3cfc34a51e7ccefb9f4e3a8406d1553d288430a9451dfa": {
+    "id": "DC-024",
+    "description": "Светлая широкополая шляпа, короткая борода и широкая улыбка; на фоне голубое небо.",
+    "source_path": "data/train/real/12444.jpg",
+    "synthetic": false
+  },
+  "f78a5990a7c25da31f9f0df5fabceac648b71e0cf532797436c79d764a1f86f4": {
+    "id": "DC-025",
+    "description": "Короткие тёмные волосы, приоткрытый рот и взгляд в сторону; плечи укутаны полосатой оранжево-голубой тканью.",
+    "source_path": "data/train/real/12376.jpg",
+    "synthetic": false
+  },
+  "14499c0a1fc2fed07cc20c129d371d1fb38a2cdd75992c269fe605d7f937ea32": {
+    "id": "DC-026",
+    "description": "Тёмная кепка с цветной вышивкой, тонкие очки и прикрытые глаза; пальцы подняты к губам.",
+    "source_path": "data/train/real/12350.jpg",
+    "synthetic": false
+  },
+  "a0fd5a95e611bcf8dc28cd7591f3f7609aae3a3777e240bc9ec14e89303321a0": {
+    "id": "DC-027",
+    "description": "Густые седовато-каштановые волосы, лёгкая улыбка; за головой светлый фон с разноцветными надписями.",
+    "source_path": "data/train/real/12372.jpg",
+    "synthetic": false
+  },
+  "d3b24fe1cd7b218e06d51e742071697e38b7c90427b6c17ee6fb4b9b564e4028": {
+    "id": "DC-028",
+    "description": "Короткие тёмные волосы и нейтральное выражение лица; тёмная одежда, однотонный серый фон.",
+    "source_path": "data/train/real/12360.jpg",
+    "synthetic": false
+  },
+  "145cef3b79a3ad4257e454cf9d0f5ce943cd5085c8974232e4e5648844004078": {
+    "id": "DC-029",
+    "description": "Длинные светлые волосы, небольшая улыбка и прямой взгляд; фон светлый и размытый.",
+    "source_path": "data/train/real/12352.jpg",
+    "synthetic": false
+  },
+  "8bb960be03bb7eb8066de7c51d8ce878d0b28810e8b83802d39d69bf77635cb0": {
+    "id": "DC-030",
+    "description": "Короткие седоватые волосы, очки и гарнитура на ухе; лицо повёрнуто в сторону, тёмный пиджак и светлая рубашка.",
+    "source_path": "data/train/real/12402.jpg",
+    "synthetic": false
+  },
+  "20d130e9e985b29cd9e5fade977b8bb116ef580f5291aa511c338b6dfc802797": {
+    "id": "DC-031",
+    "description": "Длинные прямые чёрные волосы и лёгкая улыбка; на лице прохладный оттенок освещения, позади тёмный фон.",
+    "source_path": "data/train/real/12384.jpg",
+    "synthetic": false
+  },
+  "c15606a0cb6915fafb01549d87efa9e580d359520467af61f5b4e21d26b68fd9": {
+    "id": "DC-032",
+    "description": "Тёмные очки, короткие волосы и щетина; глаза закрыты, ладонь поднята над лбом, виден белый шарф.",
+    "source_path": "data/train/real/12410.jpg",
+    "synthetic": false
+  },
+  "1e6b5c7de13e89f7df75d3e5598e81d95de3fc15d2e2095e52c3e48d17d0abac": {
+    "id": "DC-033",
+    "description": "Каштановые волосы собраны с боковым пробором; взгляд опущен, лёгкая улыбка, светлый фон.",
+    "source_path": "data/train/real/12420.jpg",
+    "synthetic": false
+  },
+  "b82b5f4e5cb51d3a5e8254487d41037c589860196c5e7dba081c52ef45006721": {
+    "id": "DC-034",
+    "description": "Короткие поднятые вверх тёмные волосы, усы и небольшая борода; голова повёрнута назад к камере, рука возле подбородка.",
+    "source_path": "data/train/real/12396.jpg",
+    "synthetic": false
+  },
+  "7f83593dd8bda8172862037c9ed7fb5fa15a4414330b97ef7cd4a8d62bdea7f8": {
+    "id": "DC-035",
+    "description": "Тёмные прямоугольные очки, густые волосы и борода; широкая улыбка, тёмный шарф, размытые люди позади.",
+    "source_path": "data/train/real/12436.jpg",
+    "synthetic": false
+  },
+  "35696a25dc1eeffdeeca4b66d2d319506e2aea30b5626a2a8aba4fac8d772a57": {
+    "id": "DC-036",
+    "description": "Короткие светлые волосы и спокойная улыбка; синий воротник, светлый фон.",
+    "source_path": "data/train/fake/12397.jpg",
+    "synthetic": true
+  },
+  "2a42b97d9b62705d62ef9b1f2cbbaff908a249b0a122337017bcf44a210f5717": {
+    "id": "DC-037",
+    "description": "Короткие тёмные волосы, маленькие серьги и приоткрытый рот; голубая одежда, тёмный коричневый фон.",
+    "source_path": "data/train/fake/12401.jpg",
+    "synthetic": true
+  },
+  "08cef779eef5522b86548c0f2d045ef451598971a3305b5b2fb9a0733765202a": {
+    "id": "DC-038",
+    "description": "Длинные тёмные волосы и широкая улыбка с розовой помадой; голова немного наклонена, фон размыт.",
+    "source_path": "data/train/fake/12441.jpg",
+    "synthetic": true
+  },
+  "6cdd7206a370472afa30dbd7f172bb342c3ae803708327a4e4987881405c1561": {
+    "id": "DC-039",
+    "description": "Длинные светло-каштановые волосы, взгляд в сторону и слегка открытый рот; возле лица находится микрофон.",
+    "source_path": "data/train/fake/12439.jpg",
+    "synthetic": true
+  },
+  "7585fb816e439b74d916387e793abbb1a04699fe5cd7e897915ab5054df05530": {
+    "id": "DC-040",
+    "description": "Короткие седоватые волосы, тёмные солнцезащитные очки и сдержанная улыбка; тёмная куртка и узорчатый шарф.",
+    "source_path": "data/train/fake/12361.jpg",
+    "synthetic": true
+  },
+  "68ea40152f9d623dbe4b66b346454d203611bdb1e2bf6038a2bdf4b9df85d241": {
+    "id": "DC-041",
+    "description": "Тёмные волосы убраны назад, небольшие серьги и тонкая цепочка; розовая одежда, лёгкая улыбка.",
+    "source_path": "data/train/fake/12413.jpg",
+    "synthetic": true
+  },
+  "0c0a9d6f9edc27513892e751f173fdb8467805077485f7f0c6094f8c4812dbde": {
+    "id": "DC-042",
+    "description": "Кепка с узором, короткая борода и нейтральное выражение; на заднем плане ветки и синяя ткань.",
+    "source_path": "data/train/fake/12371.jpg",
+    "synthetic": true
+  },
+  "e30179e1b7bc6dbd38c5fb8856f3e9ab05047ee6a43eb6ca81d483ee83c3abe8": {
+    "id": "DC-043",
+    "description": "Светлые вьющиеся волосы, широкая улыбка и прямой взгляд; светлый размытый фон.",
+    "source_path": "data/train/fake/12385.jpg",
+    "synthetic": true
+  },
+  "1956b56b46d94d745fc513bae73d526572304d63fdcf1c895ae1b67426bf9cc2": {
+    "id": "DC-044",
+    "description": "Короткие тёмные волосы и красный ободок; красно-оранжевый шарф, небольшая улыбка.",
+    "source_path": "data/train/fake/12387.jpg",
+    "synthetic": true
+  },
+  "e167074434396fb0dda1e1b19ecd270ec5df2991105a917f6b0a79c3d54fd244": {
+    "id": "DC-045",
+    "description": "Короткие светло-каштановые волосы, широкая улыбка; светлая рубашка, почти однотонный кремовый фон.",
+    "source_path": "data/train/fake/12409.jpg",
+    "synthetic": true
+  },
+  "6dc51b8781aa28dc29fc12cf94bf62cf6ea6a7d867bcef7a56ae9ee00e2c3dc7": {
+    "id": "DC-046",
+    "description": "Короткие седовато-каштановые волосы, тонкие очки, усы и улыбка; на фоне тёплые оттенки интерьера.",
+    "source_path": "data/train/fake/12379.jpg",
+    "synthetic": true
+  },
+  "e8e3e456b45d05d56ed176c0f3a95f84ebac7942b389c8a900ce8881a845b65c": {
+    "id": "DC-047",
+    "description": "Короткие аккуратно зачёсанные волосы и серьёзное выражение лица; светлая рубашка, размытая зелень позади.",
+    "source_path": "data/train/fake/12423.jpg",
+    "synthetic": true
+  },
+  "6514d23bb861e81ded4677a84ed674578bffda94c1532b79730291c56cc10b49": {
+    "id": "DC-048",
+    "description": "Прямые каштановые волосы с боковым пробором, лёгкая улыбка; фон из деревянных поверхностей.",
+    "source_path": "data/train/fake/12433.jpg",
+    "synthetic": true
+  },
+  "1d3ed7d51a0470a7683e9d36b775c555d07d76ae2bfe1f459805ce14895b5510": {
+    "id": "DC-049",
+    "description": "Короткие тёмные волосы и борода; лицо в три четверти, губы сомкнуты, тёплый коричневый фон.",
+    "source_path": "data/train/fake/12345.jpg",
+    "synthetic": true
+  },
+  "f14121b3de1db6dea59cad0676a620361ff60b78fc7e731f497d74e4a973368c": {
+    "id": "DC-050",
+    "description": "Короткие вьющиеся каштановые волосы и широкая улыбка; портрет на ярком солнце, светлый фон.",
+    "source_path": "data/train/fake/12353.jpg",
+    "synthetic": true
+  },
+  "5ce19aff1eabb1c655fab24a6c59821b2613c3bcc57b58d30bab73a393696cfc": {
+    "id": "DC-051",
+    "description": "Короткие тёмные волосы с красно-оранжевым ободком, длинные серьги и широкая улыбка; оранжевая одежда, зелень на фоне.",
+    "source_path": "data/train/fake/12357.jpg",
+    "synthetic": true
+  },
+  "635db7736ee45da98ad795af28e7166c261aa107705f78ec627f45ba198df090": {
+    "id": "DC-052",
+    "description": "Очень короткие седоватые волосы и широкая улыбка; портрет на улице, размытая зелень позади.",
+    "source_path": "data/train/fake/12383.jpg",
+    "synthetic": true
+  },
+  "09e2acdd728fc00920990c861ca10c28ca9231138f28c560f161a3f2f0561f8a": {
+    "id": "DC-053",
+    "description": "Короткие седые волосы, прямоугольные очки и улыбка; тёмный пиджак, тёмный фон.",
+    "source_path": "data/train/fake/12355.jpg",
+    "synthetic": true
+  },
+  "c16dd55c25dbd43b206ebbebffb2aa911f9b72cbfce29170dde16a1bc9f4555e": {
+    "id": "DC-054",
+    "description": "Длинные светлые волосы, яркая помада и широкая улыбка; лицо немного повёрнуто в сторону.",
+    "source_path": "data/train/fake/12435.jpg",
+    "synthetic": true
+  },
+  "f1e0a5c2b863ce2a94cfb68009f74ce74db1a523f412e5675aded47b35c29953": {
+    "id": "DC-055",
+    "description": "Длинные прямые каштановые волосы и спокойное выражение лица; на тёмном фоне виден фрагмент другого человека.",
+    "source_path": "data/train/fake/12363.jpg",
+    "synthetic": true
+  },
+  "c991758d82d8b49ec90a57aaaee0262ddd64cc5ccb398cc4f759b7f715c0cafe": {
+    "id": "DC-056",
+    "description": "Светлые вьющиеся волосы убраны назад, широкая улыбка; красная одежда и фактурный серый фон.",
+    "source_path": "data/train/fake/12365.jpg",
+    "synthetic": true
+  },
+  "e55a2aaa071cbdbe9f0bc1f48471ee61385276ccbe0f013c970b88a2a1afba4e": {
+    "id": "DC-057",
+    "description": "Прямые тёмные волосы с боковым пробором и небольшая улыбка; размытая зелень на заднем плане.",
+    "source_path": "data/train/fake/12427.jpg",
+    "synthetic": true
+  },
+  "fe4b0ab088719bc7f59e7a1814910f295e97fa94bcd8b47400b005ceae062b38": {
+    "id": "DC-058",
+    "description": "Короткие густые тёмные волосы и широкая улыбка; синяя одежда с оранжевым воротником, яркое освещение.",
+    "source_path": "data/train/fake/12351.jpg",
+    "synthetic": true
+  },
+  "48097a32fa4d7c47e24f2fc8c8a0341c15ab67cf9254a594691b23008003f0b5": {
+    "id": "DC-059",
+    "description": "Каштановые волосы зачёсаны назад, широкая улыбка; тёмная одежда на светлом фоне.",
+    "source_path": "data/train/fake/12369.jpg",
+    "synthetic": true
+  },
+  "43ed8d378458f5c4b18f389c8219fab02be4ec29f975592cd2d16ec105c90e17": {
+    "id": "DC-060",
+    "description": "Короткие светлые волосы и лёгкая улыбка; белый воротник, тёмный размытый фон.",
+    "source_path": "data/train/fake/12349.jpg",
+    "synthetic": true
+  },
+  "c8388242ff6ca6895a7936b68114c6b1609c7613bc576316afc415ba5bddae4d": {
+    "id": "DC-061",
+    "description": "Густые короткие тёмные волосы и небольшая улыбка; голубая одежда, серо-зелёный фон.",
+    "source_path": "data/train/fake/12389.jpg",
+    "synthetic": true
+  },
+  "39f3d73ea6c90bf6c669f495b7f96d9e63ca02379c13db1c7f3ad7b9b8728428": {
+    "id": "DC-062",
+    "description": "Светло-каштановые волосы до плеч и широкая улыбка; на заднем плане тёмная поверхность и зелень.",
+    "source_path": "data/train/fake/12393.jpg",
+    "synthetic": true
+  },
+  "0d66bf9bb27cddecc67b2f1059c5a6710ba5dffd91b3fcaf2afdf56bb0d60ec6": {
+    "id": "DC-063",
+    "description": "Короткие тёмные волосы убраны от лица, приоткрытый рот и улыбка; белый воротник, светлый интерьер.",
+    "source_path": "data/train/fake/12415.jpg",
+    "synthetic": true
+  },
+  "c80411298434b0584658713c5c33644871b41cd1a57336f847f4c36a61ed489f": {
+    "id": "DC-064",
+    "description": "Чёрная кепка с белыми овальными узорами, короткие тёмные волосы и спокойная улыбка; лицо в три четверти.",
+    "source_path": "data/train/fake/12367.jpg",
+    "synthetic": true
+  },
+  "cf2e9c372517550c52d2ab1fe232580d2b7a2c010981253c51cff47b86e1666a": {
+    "id": "DC-065",
+    "description": "Длинные тёмные волосы, серьги и слегка приоткрытый рот; взгляд направлен в сторону, тёплый деревянный фон.",
+    "source_path": "data/train/fake/12391.jpg",
+    "synthetic": true
+  },
+  "197e473dc8d75534fa58c525e2317b3b559dc0acc62fbd861d7c22db5392dac6": {
+    "id": "DC-066",
+    "description": "Чёрный плоский головной убор с золотистыми кистями, яркая красная помада и широкая улыбка; тёмный фон.",
+    "source_path": "data/train/fake/12381.jpg",
+    "synthetic": true
+  },
+  "bedf32c3de1526f1f8d6fbc36115961fcd1c5166036679aac941ae69ac4acc93": {
+    "id": "DC-067",
+    "description": "Каштановые волосы убраны назад, серьги и широкая улыбка; однотонный серый фон.",
+    "source_path": "data/train/fake/12407.jpg",
+    "synthetic": true
+  },
+  "7a030d3bf08f8a9afd6b21630aa7376b7fe4095dc77ea3f94d8ce16b254bad2d": {
+    "id": "DC-068",
+    "description": "Каштановые волосы до плеч и широкая улыбка; светлая одежда, рядом частично видно другое улыбающееся лицо.",
+    "source_path": "data/train/fake/12359.jpg",
+    "synthetic": true
+  },
+  "9e282e26d5b1a58f1164333ace903c752513d784ca8285b91bb352c68b72caf7": {
+    "id": "DC-069",
+    "description": "Длинные каштановые волосы с боковым пробором и широкая улыбка; светлый фон и яркое освещение.",
+    "source_path": "data/train/fake/12425.jpg",
+    "synthetic": true
+  },
+  "822bcfd5562e841fcf9254f072b69e7aa1b3ebdd0d4df89413c3bacf5816f91a": {
+    "id": "DC-070",
+    "description": "Тёмные вьющиеся волосы с сединой, очки в тонкой оправе и серьги; сдержанное выражение лица, зелёный фон.",
+    "source_path": "data/train/fake/12417.jpg",
+    "synthetic": true
+  },
+  "f8a51d6eeffbe551832b658a0f07355dbd0380e6e7437076b89b834076888261": {
+    "id": "DC-071",
+    "description": "Короткие каштановые волосы с боковым пробором, лёгкая улыбка; светло-голубой воротник и размытый зелёный фон.",
+    "source_path": "data/validation/real/12398.jpg",
+    "synthetic": false
+  },
+  "877f358e584681176355506dcd8110b86bd15deecacce8a9b237e5848ae50de8": {
+    "id": "DC-072",
+    "description": "Светлые прямые волосы, узорчатый ободок и спокойное выражение лица; розовая одежда, яркая зелень позади.",
+    "source_path": "data/validation/real/12444.jpg",
+    "synthetic": false
+  },
+  "88826d525c4f0311dfad256b9bdc3cf2011d5cd92a5156d1636f159b30d11641": {
+    "id": "DC-073",
+    "description": "Короткие седые волосы и тонкие круглые очки; приоткрытый рот, тёмный пиджак и светлая рубашка.",
+    "source_path": "data/validation/real/12428.jpg",
+    "synthetic": false
+  },
+  "c2f3a18b38d0468b9d5611c98c8ed324aba414338a802f2a6a0c7d683c78d956": {
+    "id": "DC-074",
+    "description": "Очень короткие волосы, крупные наушники с микрофоном и тёмная объёмная куртка; взгляд направлен в сторону.",
+    "source_path": "data/validation/real/12372.jpg",
+    "synthetic": false
+  },
+  "af37ef04227271dee8453abedfae14b7a7f9d7451c1d12fca47d7aa99c19bd81": {
+    "id": "DC-075",
+    "description": "Тёмные волосы убраны назад; лицо в три четверти, губы сомкнуты; тёплый жёлтый оттенок освещения.",
+    "source_path": "data/validation/real/12356.jpg",
+    "synthetic": false
+  },
+  "86f0abde013cd7ca801abd962c91229a134bae46edc82fdc24c34a346d5e1b04": {
+    "id": "DC-076",
+    "description": "Короткие каштановые волосы, небольшая улыбка; синяя одежда, размытый фон с деталями интерьера.",
+    "source_path": "data/validation/fake/12363.jpg",
+    "synthetic": true
+  },
+  "76265fad814590218523c2e2da0da671ebaea59037452776b74a687717fbe4ec": {
+    "id": "DC-077",
+    "description": "Прямые чёрные волосы с чёлкой и широкая улыбка; голова слегка повёрнута, зелёно-коричневый фон.",
+    "source_path": "data/validation/fake/12375.jpg",
+    "synthetic": true
+  },
+  "53449ebef83a6a786cc0bf954b5ee96c011c47b3a2d3199d0d8b9ca79ad33cc7": {
+    "id": "DC-078",
+    "description": "Короткие светло-каштановые волосы и слегка открытый рот; розоватая одежда, однотонный зелёный фон.",
+    "source_path": "data/validation/fake/12349.jpg",
+    "synthetic": true
+  },
+  "0f8a3206b87bf4520342fae52e1888a4f9a5727df1cdc769b6a4af100647fea0": {
+    "id": "DC-079",
+    "description": "Длинные светлые волосы и серьги; лицо направлено немного вверх, рот приоткрыт; сине-фиолетовый фон.",
+    "source_path": "data/validation/fake/12347.jpg",
+    "synthetic": true
+  },
+  "f52a7c80b41d32e5dd22820c4be00d4470568f2a32c07c611205dce65aa115c0": {
+    "id": "DC-080",
+    "description": "Длинные каштановые волосы и небольшая улыбка; тёмная одежда с меховой отделкой, тёплый фон.",
+    "source_path": "data/validation/fake/12389.jpg",
+    "synthetic": true
+  },
+  "3f7c1b0e4ae266564afcf97653cfbcb9e34d3514fa1f307b4e21fd4d379029f7": {
+    "id": "DC-081",
+    "description": "Яркий головной убор с синими и жёлтыми перьями и голубыми цветами; блестящий макияж, взгляд в сторону.",
+    "source_path": "data/test/real/12376.jpg",
+    "synthetic": false
+  },
+  "cdb593480e2a12986c1dd67c677b72de78cbba242f087e262ba5aed380e1557b": {
+    "id": "DC-082",
+    "description": "Чёрные волосы собраны назад, красная помада; лицо в три четверти, на фоне размытая зелень.",
+    "source_path": "data/test/real/12438.jpg",
+    "synthetic": false
+  },
+  "b03988f95a31f32f1355a34f01aaa607c331644954c711bb74165531d3ede871": {
+    "id": "DC-083",
+    "description": "Тёмные волосы с длинной чёлкой, усы и борода; глаза закрыты, перед ртом микрофон, тёмный фон.",
+    "source_path": "data/test/real/12370.jpg",
+    "synthetic": false
+  },
+  "ed6df2eddb33cb45cd41c4577ae1d43c5e1b8f763ffacf60f79f1388b747eb41": {
+    "id": "DC-084",
+    "description": "Длинные чёрные волосы, серьги и розовая помада; лёгкая улыбка, рядом частично виден человек в тёмной одежде.",
+    "source_path": "data/test/real/12418.jpg",
+    "synthetic": false
+  },
+  "80da83d2eb0a2ec22c5f1bf805e11a2ac511faec408a102779d1733cc11eef83": {
+    "id": "DC-085",
+    "description": "Длинные ярко-рыжие волосы, большой бирюзовый бант и яркий макияж; широкая улыбка, зелёный фон.",
+    "source_path": "data/test/real/12432.jpg",
+    "synthetic": false
+  },
+  "b27bb2b365d01ed49bb2a23f6b2ff2a85e668318de49b1c54f029cef5e73f4d9": {
+    "id": "DC-086",
+    "description": "Короткие светло-каштановые волосы, нахмуренные брови и открытый рот; тёмная куртка, яркий дневной свет.",
+    "source_path": "data/test/real/12396.jpg",
+    "synthetic": false
+  },
+  "8ae5c424ce3f3a87c159d6e8d4e9bfac2a7eaa16afbb80983c4013f1c462116f": {
+    "id": "DC-087",
+    "description": "Короткие прямые чёрные волосы с косой чёлкой; губы вытянуты, на нижней губе заметны металлические украшения; клетчатая одежда.",
+    "source_path": "data/test/real/12358.jpg",
+    "synthetic": false
+  },
+  "eb1c3c46ba50ba582074656ad65bc019f04717d786be28deb40b090c2acf8c78": {
+    "id": "DC-088",
+    "description": "Длинные каштановые волосы с косой чёлкой и улыбка; голова наклонена, фон зелёный и размытый.",
+    "source_path": "data/test/real/12414.jpg",
+    "synthetic": false
+  },
+  "bed222d30790c434ab325ba9b37e70a2c2ebd90c44265f7e46a5f932ddad5be2": {
+    "id": "DC-089",
+    "description": "Тёмные волосы собраны назад, небольшая улыбка; синяя одежда, на фоне размытые люди.",
+    "source_path": "data/test/real/12406.jpg",
+    "synthetic": false
+  },
+  "31eaa3b5165c5532942cf960d29c95f0057a81cd065d639b1cfc04acaf074c59": {
+    "id": "DC-090",
+    "description": "Коричневый головной убор с белыми звёздчатыми украшениями, короткие седые волосы и открытый рот; тёмный пиджак и светлая рубашка.",
+    "source_path": "data/test/real/12346.jpg",
+    "synthetic": false
+  },
+  "21b00a5fc01883964d5a443c787eb73d7bdccfea04cea6883abc84c30fedc817": {
+    "id": "DC-091",
+    "description": "Длинные прямые тёмные волосы и лёгкая улыбка; тёплый красно-коричневый фон.",
+    "source_path": "data/test/fake/12371.jpg",
+    "synthetic": true
+  },
+  "668ffa790712eb4c62d478cb37bfd46f34839ca5f2923104ac118224d611a2a4": {
+    "id": "DC-092",
+    "description": "Короткие тёмные волосы, прямоугольные очки и борода; лицо в три четверти, рот слегка открыт.",
+    "source_path": "data/test/fake/12391.jpg",
+    "synthetic": true
+  },
+  "a7c236b1ee0bc2d1c1198396a65a3997be5ea181eea8bb20bf804d226d4f51ee": {
+    "id": "DC-093",
+    "description": "Короткие тёмные волосы, усы и борода; широкая улыбка, тёмная одежда и светлый фон.",
+    "source_path": "data/test/fake/12419.jpg",
+    "synthetic": true
+  },
+  "939e78240d224af8dbce5406f89f8d7b9321211a20d92e591d27ce77a9350e56": {
+    "id": "DC-094",
+    "description": "Короткие бирюзовые волосы, серьги-кольца и широкая улыбка; бирюзовый воротник, светлый фон.",
+    "source_path": "data/test/fake/12433.jpg",
+    "synthetic": true
+  },
+  "62417d8d396e74a54e4ea1aa5dbe2dee9e7e66dfe36ff656651d89f13b8f7fac": {
+    "id": "DC-095",
+    "description": "Короткие поднятые вверх светлые волосы и широкая улыбка; синий воротник, светлый фон с красной полосой.",
+    "source_path": "data/test/fake/12439.jpg",
+    "synthetic": true
+  },
+  "7ca6a8684746bf9c8596a9324c475836438b62e5b59519a4123a90e228435c81": {
+    "id": "DC-096",
+    "description": "Короткие светло-каштановые волосы, чёрные прямоугольные очки и широкая улыбка; размытый серо-зелёный фон.",
+    "source_path": "data/test/fake/12353.jpg",
+    "synthetic": true
+  },
+  "61c07c4354f27d326e4184b035e829e4137d84c6e4e14cf0748ade49a2cae72d": {
+    "id": "DC-097",
+    "description": "Длинные каштановые волосы с боковым пробором и широкая улыбка; тёмный фон с вертикальными светлыми деталями.",
+    "source_path": "data/test/fake/12411.jpg",
+    "synthetic": true
+  },
+  "1198730c2a7da7140886fceaa95fe1d326404cb5d579e43118f6d47562ca73b8": {
+    "id": "DC-098",
+    "description": "Тёмные волосы, широко открытый рот в улыбке и прикрытые глаза; яркий тёплый свет на лице.",
+    "source_path": "data/test/fake/12401.jpg",
+    "synthetic": true
+  },
+  "8c68fbae679ee12ad61704c3cde77bfce3fcb8a4d337a0fea3c660b4eba3897d": {
+    "id": "DC-099",
+    "description": "Короткие светло-каштановые волосы; возле ушей подняты ложки, у рта находится небольшой чёрно-синий предмет; светлый интерьер.",
+    "source_path": "data/test/fake/12347.jpg",
+    "synthetic": true
+  },
+  "5bc48c74424dacc9537c64c7cf6fdc3d69e935766105f4673742729d81529ad2": {
+    "id": "DC-100",
+    "description": "Густые тёмные волосы, лёгкая щетина и приоткрытый рот; на заднем плане стволы деревьев и светлое небо.",
+    "source_path": "data/test/fake/12349.jpg",
+    "synthetic": true
+  }
+}

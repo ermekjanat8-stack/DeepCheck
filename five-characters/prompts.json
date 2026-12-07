@@ -1,0 +1,40 @@
+{
+  "tool": "image_gen",
+  "items": [
+    {
+      "id": "artem",
+      "front": "C:\\Users\\asus\\.codex\\generated_images\\01a1fc81-5727-75f2-825e-76d2150a0d78\\exec-24aa2c30-1984-4b4a-93e8-fb7c43e6e84d.png",
+      "side": "C:\\Users\\asus\\.codex\\generated_images\\01a1fc81-5727-75f2-825e-76d2150a0d78\\exec-e1594d1c-5dec-404a-b98e-59ce7154310d.png",
+      "front_prompt": "Use case: photorealistic-natural. Create a single square realistic head-and-shoulders studio portrait for a fictional-character demonstration. A completely fictional adult man age 32, short wavy auburn hair, light freckles, clean shaven, a navy crewneck shirt. Front-facing, full unobstructed face looking at camera, neutral expression with slight relaxed smile, neutral light gray background, soft even daylight, realistic skin texture. Original invented character, no resemblance to any known real individual intended. No text, watermark, collage or accessories other than those specified.",
+      "side_prompt": "Edit this generated fictional character portrait. Preserve exactly the character's facial structure, age, hair, skin details, clothing and accessories. Change the pose to a clear three-quarter view, head and shoulders rotated about 35 degrees toward image right, eyes looking toward camera. Same square head-and-shoulders realistic studio photography, soft light gray backdrop. Single portrait, no text or collage."
+    },
+    {
+      "id": "mira",
+      "front": "C:\\Users\\asus\\.codex\\generated_images\\01a1fc81-5727-75f2-825e-76d2150a0d78\\exec-75836816-2e6b-40db-8e6e-4176f5dc9c32.png",
+      "side": "C:\\Users\\asus\\.codex\\generated_images\\01a1fc81-5727-75f2-825e-76d2150a0d78\\exec-a623e623-23c7-4d10-8591-cf18fc47f95a.png",
+      "front_prompt": "Use case: photorealistic-natural. Create a single square realistic head-and-shoulders studio portrait for a fictional-character demonstration. A completely fictional adult woman age 29, straight chin-length black bob haircut, round thin metal glasses, a mustard sweater. Front-facing, full unobstructed face looking at camera, neutral expression with slight relaxed smile, neutral light gray background, soft even daylight, realistic skin texture. Original invented character, no resemblance to any known real individual intended. No text, watermark, collage or accessories other than those specified.",
+      "side_prompt": "Edit this generated fictional character portrait. Preserve exactly the character's facial structure, age, hair, skin details, clothing and accessories. Change the pose to a clear three-quarter view, head and shoulders rotated about 35 degrees toward image right, eyes looking toward camera. Same square head-and-shoulders realistic studio photography, soft light gray backdrop. Single portrait, no text or collage."
+    },
+    {
+      "id": "lev",
+      "front": "C:\\Users\\asus\\.codex\\generated_images\\01a1fc81-5727-75f2-825e-76d2150a0d78\\exec-9bfe2f65-0722-4ab2-8c22-2a05bd674d55.png",
+      "side": "C:\\Users\\asus\\.codex\\generated_images\\01a1fc81-5727-75f2-825e-76d2150a0d78\\exec-f536efbd-625c-40c4-9501-a7aecdc81435.png",
+      "front_prompt": "Use case: photorealistic-natural. Create a single square realistic head-and-shoulders studio portrait for a fictional-character demonstration. A completely fictional adult man age 44, dark skin, close cropped black hair, short neat beard, a forest green shirt. Front-facing, full unobstructed face looking at camera, neutral expression with slight relaxed smile, neutral light gray background, soft even daylight, realistic skin texture. Original invented character, no resemblance to any known real individual intended. No text, watermark, collage or accessories other than those specified.",
+      "side_prompt": "Edit this generated fictional character portrait. Preserve exactly the character's facial structure, age, hair, skin details, clothing and accessories. Change the pose to a clear three-quarter view, head and shoulders rotated about 35 degrees toward image right, eyes looking toward camera. Same square head-and-shoulders realistic studio photography, soft light gray backdrop. Single portrait, no text or collage."
+    },
+    {
+      "id": "alisa",
+      "front": "C:\\Users\\asus\\.codex\\generated_images\\01a1fc81-5727-75f2-825e-76d2150a0d78\\exec-1d33ed85-c9b6-4f69-9f29-ed90ca0b9c0e.png",
+      "side": "C:\\Users\\asus\\.codex\\generated_images\\01a1fc81-5727-75f2-825e-76d2150a0d78\\exec-24acae6c-8860-44a5-9d97-fde7fde26ca7.png",
+      "front_prompt": "Use case: photorealistic-natural. Create a single square realistic head-and-shoulders studio portrait for a fictional-character demonstration. A completely fictional adult woman age 38, long curly red hair, freckles, a plum-colored blouse. Front-facing, full unobstructed face looking at camera, neutral expression with slight relaxed smile, neutral light gray background, soft even daylight, realistic skin texture. Original invented character, no resemblance to any known real individual intended. No text, watermark, collage or accessories other than those specified.",
+      "side_prompt": "Edit this generated fictional character portrait. Preserve exactly the character's facial structure, age, hair, skin details, clothing and accessories. Change the pose to a clear three-quarter view, head and shoulders rotated about 35 degrees toward image right, eyes looking toward camera. Same square head-and-shoulders realistic studio photography, soft light gray backdrop. Single portrait, no text or collage."
+    },
+    {
+      "id": "timur",
+      "front": "C:\\Users\\asus\\.codex\\generated_images\\01a1fc81-5727-75f2-825e-76d2150a0d78\\exec-056cb380-a2f3-4b4f-9097-a512fdc6ac8c.png",
+      "side": "C:\\Users\\asus\\.codex\\generated_images\\01a1fc81-5727-75f2-825e-76d2150a0d78\\exec-4c608484-fd1f-4494-b050-3cde5c485dca.png",
+      "front_prompt": "Use case: photorealistic-natural. Create a single square realistic head-and-shoulders studio portrait for a fictional-character demonstration. A completely fictional adult man age 36, straight black hair swept to the side, no beard, a beige collared shirt. Front-facing, full unobstructed face looking at camera, neutral expression with slight relaxed smile, neutral light gray background, soft even daylight, realistic skin texture. Original invented character, no resemblance to any known real individual intended. No text, watermark, collage or accessories other than those specified.",
+      "side_prompt": "Edit this generated fictional character portrait. Preserve exactly the character's facial structure, age, hair, skin details, clothing and accessories. Change the pose to a clear three-quarter view, head and shoulders rotated about 35 degrees toward image right, eyes looking toward camera. Same square head-and-shoulders realistic studio photography, soft light gray backdrop. Single portrait, no text or collage."
+    }
+  ]
+}

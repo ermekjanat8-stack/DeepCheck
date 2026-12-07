@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv-mac/
+.mac-setup.json
+.cache/
+*.onnx
+*.zip
+*.log
+.DS_Store
+scanner-data/
+.env
+.env.*

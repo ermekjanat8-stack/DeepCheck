@@ -1,0 +1,112 @@
+[
+  {
+    "id": "DEMO-001",
+    "name": "Артём Вейл",
+    "birth_date": "1994-03-12",
+    "biography": "Архивист города Северный Берег. Восстанавливает старые карты, увлекается астрономией.",
+    "visual_description": "Короткие волнистые рыжеватые волосы, веснушки, тёмно-синий свитер.",
+    "fictional": true,
+    "synthetic": true,
+    "disclaimer": "Демо: персонаж, дата рождения и биография придуманы.",
+    "images": [
+      {
+        "path": "artem/front.png",
+        "sha256": "fd99d471c1791543dce0e3b58f21f8d533ce384e01e924d7a68bdc0157d77a56",
+        "pose": "front"
+      },
+      {
+        "path": "artem/side.png",
+        "sha256": "ea7346b55584565b86856d8f37b0ec995663c862829aa579f0873d91b2f530e6",
+        "pose": "side"
+      }
+    ]
+  },
+  {
+    "id": "DEMO-002",
+    "name": "Мира Линн",
+    "birth_date": "1997-08-24",
+    "biography": "Инженер городской обсерватории. Создаёт оптические приборы и ведёт кружок робототехники.",
+    "visual_description": "Чёрное каре, круглые очки, горчичный свитер.",
+    "fictional": true,
+    "synthetic": true,
+    "disclaimer": "Демо: персонаж, дата рождения и биография придуманы.",
+    "images": [
+      {
+        "path": "mira/front.png",
+        "sha256": "c78d095829a391e6ddbac2d46d60d3a0cbed22e82196d211ee938faee354f40b",
+        "pose": "front"
+      },
+      {
+        "path": "mira/side.png",
+        "sha256": "b3087fbdd765a76077743c20f3d7eb660dcdb3d91bbd41f29c66a3fee872f9dc",
+        "pose": "side"
+      }
+    ]
+  },
+  {
+    "id": "DEMO-003",
+    "name": "Лев Норд",
+    "birth_date": "1982-02-07",
+    "biography": "Смотритель морского музея. Собирает модели кораблей и организует экскурсии.",
+    "visual_description": "Короткие чёрные волосы, аккуратная борода, зелёная рубашка.",
+    "fictional": true,
+    "synthetic": true,
+    "disclaimer": "Демо: персонаж, дата рождения и биография придуманы.",
+    "images": [
+      {
+        "path": "lev/front.png",
+        "sha256": "232524dd547bee4049335d67981a6518ae97e5e4113f0524458d07be80fc1129",
+        "pose": "front"
+      },
+      {
+        "path": "lev/side.png",
+        "sha256": "4cdfcd30aaa2f7ed57fcb5adcd6425a929e477712513d388912366c7284a5788",
+        "pose": "side"
+      }
+    ]
+  },
+  {
+    "id": "DEMO-004",
+    "name": "Алиса Ривер",
+    "birth_date": "1988-06-19",
+    "biography": "Реставратор городской библиотеки. Изучает историю книг и рисует ботанические иллюстрации.",
+    "visual_description": "Длинные вьющиеся рыжие волосы, веснушки, сливовая блуза.",
+    "fictional": true,
+    "synthetic": true,
+    "disclaimer": "Демо: персонаж, дата рождения и биография придуманы.",
+    "images": [
+      {
+        "path": "alisa/front.png",
+        "sha256": "980949c6dde58255522fb651ac71913e57fd991e2bbde5c91e8526b67d0ec763",
+        "pose": "front"
+      },
+      {
+        "path": "alisa/side.png",
+        "sha256": "db19e7bd6176a14425daecee9135d136a77ff1039b06d6cf57fd7f2388a286fb",
+        "pose": "side"
+      }
+    ]
+  },
+  {
+    "id": "DEMO-005",
+    "name": "Тимур Скай",
+    "birth_date": "1990-11-03",
+    "biography": "Архитектор парковых пространств. Проектирует пешеходные маршруты и занимается фотографией.",
+    "visual_description": "Чёрные волосы с боковым пробором, бежевая рубашка, без бороды.",
+    "fictional": true,
+    "synthetic": true,
+    "disclaimer": "Демо: персонаж, дата рождения и биография придуманы.",
+    "images": [
+      {
+        "path": "timur/front.png",
+        "sha256": "52dc35b2bc0a42dbf0aa72521f0568704b0fcc72df6889930a513e906679f319",
+        "pose": "front"
+      },
+      {
+        "path": "timur/side.png",
+        "sha256": "09856850014c6eb2e8e2ab74bdc3c895d06eb8e7cf9a3deaa8989541a0b33659",
+        "pose": "side"
+      }
+    ]
+  }
+]

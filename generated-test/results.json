@@ -1,0 +1,42 @@
+[
+  {
+    "file": "portrait-1.png",
+    "model": "base",
+    "ground_truth": "synthetic",
+    "score": 0.31288,
+    "verdict": "Недостаточно данных",
+    "faces": 1,
+    "catalog_match": false,
+    "unstable": false
+  },
+  {
+    "file": "portrait-1.png",
+    "model": "demo",
+    "ground_truth": "synthetic",
+    "score": 0.38274,
+    "verdict": "Недостаточно данных",
+    "faces": 1,
+    "catalog_match": false,
+    "unstable": false
+  },
+  {
+    "file": "portrait-2.png",
+    "model": "base",
+    "ground_truth": "synthetic",
+    "score": 0.58671,
+    "verdict": "Недостаточно данных",
+    "faces": 3,
+    "catalog_match": false,
+    "unstable": false
+  },
+  {
+    "file": "portrait-2.png",
+    "model": "demo",
+    "ground_truth": "synthetic",
+    "score": 0.91887,
+    "verdict": "Недостаточно данных",
+    "faces": 3,
+    "catalog_match": false,
+    "unstable": true
+  }
+]
